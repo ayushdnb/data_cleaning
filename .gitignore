@@ -1,0 +1,79 @@
+# ================================
+# OS / Editor / Environment
+# ================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env*
+.mypy_cache/
+.pytype/
+.ipynb_checkpoints/
+
+# ================================
+# Data folders (HUGE, keep private)
+# ================================
+# Raw corpus (≈10GB)
+raw_data/
+raw/
+data/
+training_data/
+final_bin/
+split/
+
+# Cleaned corpus (≈10GB)
+cleaned_data/
+cleaned/
+cleaned_kept/
+
+# Seeds and generated synthetic data
+seeds/
+synthetic_data/
+synth_out/
+
+# Models / Checkpoints (large binaries)
+models/
+*.ftz
+*.bin
+*.ckpt
+*.pt
+*.pth
+
+# ================================
+# Logs / Reports / Manifests
+# ================================
+logs/
+reports/
+*.jsonl
+*.log
+*.csv
+*.tsv
+kept*.txt
+dropped*.txt
+
+# ================================
+# Temporary files
+# ================================
+*.tmp
+*.bak
+*.swp
+*.zip
+*.tar
+*.gz
+*.xz
+
+# ================================
+# OS-specific metadata
+# ================================
+ehthumbs.db
+Desktop.ini
+
+# ================================
+# Python cache
+# ================================
+__pycache__/
+*.pyc
